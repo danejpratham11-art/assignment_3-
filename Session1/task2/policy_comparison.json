@@ -1,0 +1,20 @@
+{
+    "weekday_wise_policy": {
+        "daily_orders": {
+            "Monday": 37,
+            "Tuesday": 36,
+            "Wednesday": 38,
+            "Thursday": 38,
+            "Friday": 37,
+            "Saturday": 48,
+            "Sunday": 49
+        },
+        "stockout_days": 2,
+        "leftover_units": 78
+    },
+    "fixed_daily_policy": {
+        "daily_order": 37.964285714285715,
+        "stockout_days": 11,
+        "leftover_units": 72.39285714285717
+    }
+}
