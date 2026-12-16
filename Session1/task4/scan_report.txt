@@ -1,0 +1,12 @@
+
+Medical Scan Report
+
+Bright Pixel Count: 29
+
+Bounding Box:
+Minimum Row: 4
+Maximum Row: 10
+Minimum Column: 9
+Maximum Column: 15
+
+Status: FLAG
