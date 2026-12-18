@@ -1,0 +1,9 @@
+{
+    "feature": "visits_last_30",
+    "threshold": 10.833333333333332,
+    "direction": "below",
+    "train_f1": 0.8827930174563591,
+    "test_f1": 0.6666666666666666,
+    "midpoint_threshold": 9.913001429652677,
+    "midpoint_test_f1": 0.6976744186046512
+}
