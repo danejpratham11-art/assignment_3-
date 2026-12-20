@@ -1,0 +1,41 @@
+GIT SETUP PROOF
+
+1. Git Version:
+git version 2.56.1.windows.2
+
+2. Git Username:
+danejpratham11-art
+
+3. Git Email:
+224394336+danejpratham11-art@users.noreply.github.com
+
+4. Git Status:
+On branch master
+
+No commits yet
+
+Changes to be committed:
+new file: chai_sales_gen.py
+
+Changes not staged for commit:
+modified: chai_sales_gen.py
+
+Untracked files:
+.idea/
+.ipynb_checkpoints/
+chai_sales.csv
+
+5. Git Folder Listing:
+
+20-12-2026  12:14    <DIR>          ..
+20-12-2026  11:31               130 config
+20-12-2026  11:31                73 description
+20-12-2026  11:31                23 HEAD
+20-12-2026  11:31    <DIR>          hooks
+20-12-2026  12:08               200 index
+20-12-2026  11:31    <DIR>          info
+20-12-2026  11:50    <DIR>          objects
+20-12-2026  11:31    <DIR>          refs
+               4 File(s)            426 bytes
+               5 Dir(s)  49,216,401,408 bytes free
+

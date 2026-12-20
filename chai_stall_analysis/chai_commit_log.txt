@@ -1,0 +1,4 @@
+6caaf6e (HEAD -> master) Add weekly average cups
+3eadb30 Add weekly revenue analysis
+5dc4458 Add chai sales data
+9f56e6c Add chai sales generator
